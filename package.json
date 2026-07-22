@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "lil-gui": "^0.21.0",
+    "three": "^0.184.0"
+  },
+  "devDependencies": {
+    "@parcel/transformer-glsl": "^2.16.4",
+    "buffer": "^6.0.3",
+    "parcel": "^2.16.4"
+  }
+}
